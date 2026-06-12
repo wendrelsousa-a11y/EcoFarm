@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoFarm Simulator - O Desafio da Sustentabilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="farm-background">
+        <div class="sky"></div>
+        <div class="sun"></div>
+        <div class="mountains"></div>
+        <div class="ground-pattern"></div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <div class="logo-area">
+                <h1>🚜 EcoFarm Simulator</h1>
+                <p>Equilibrando Produção e Meio Ambiente - Concurso Agrinho 2026</p>
+            </div>
+            <div class="status-topo">
+                <div class="nivel-jogo">
+                    <span>🏆 Nível:</span> <strong id="txt-nivel">1</strong>/3
+                </div>
+                <div class="tempo-jogo">
+                    <span>🗓️ Mês:</span> <strong id="txt-mes">1</strong>/3
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <section class="daily-mission-panel glassmorph">
+            <div class="mission-header">
+                <span class="mission-badge">✨ MISSÃO DO DIA</span>
+                <span class="mission-reward" id="txt-recompensa">+R$ 300 de Bônus</span>
+            </div>
+            <p id="txt-missao-desc">Carregando objetivo do dia...</p>
+        </section>
+
+        <section class="status-panel">
+            <div class="status-card neumorph">
+                <div class="card-icon">💰</div>
+                <h3>Dinheiro</h3>
+                <p class="valor-status">R$ <span id="val-dinheiro">1200</span></p>
+            </div>
+            
+            <div class="status-card neumorph">
+                <div class="card-icon">🌾</div>
+                <h3>Produção Acumulada</h3>
+                <p class="valor-status"><span id="val-producao">0</span> kg</p>
+            </div>
+
+            <div class="status-card neumorph environmental-card">
+                <div class="card-icon">🌳</div>
+                <h3>Saúde Ambiental</h3>
+                <p class="valor-status"><span id="val-sustentabilidade">100</span>%</p>
+                <div class="barra-vida-bg">
+                    <div id="barra-sustentabilidade" class="barra-vida"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="event-panel glassmorph">
+            <div class="panel-header">
+                <span class="mes-badge" id="txt-badge-nivel">NÍVEL 1</span>
+                <h2 id="titulo-evento">Carregando...</h2>
+            </div>
+            <p id="msg-evento">Preparando o cenário da fazenda para tomada de decisão.</p>
+        </section>
+
+        <section class="actions-panel glassmorph">
+            <h2>Escolha sua Ação Estratégica</h2>
+            <div id="container-opcoes"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 EcoFarm Simulator - Desenvolvido para o Concurso Agrinho</p>
+    </footer>
+
+    <div id="modal-fim" class="modal-hidden">
+        <div class="modal-content glassmorph">
+            <div class="modal-icon" id="modal-icon-end">🏆</div>
+            <h2 id="titulo-fim">Fim de Ciclo</h2>
+            <p id="msg-fim">Mensagem de encerramento do jogo.</p>
+            <button id="btn-reiniciar">Avançar / Reiniciar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
